@@ -5,7 +5,7 @@ The Unite Ideas Team
 
 ***
 
-See below some direct URLs of sites where there's interesting content which could be used to get started in this challenge. If you scrape a site, please share your dataset with the community:
+See below some direct URLs of sites where there's interesting content which could be used to get started in this challenge.   
 
 
 Format: 
@@ -19,7 +19,9 @@ We suggest to use .Json format.
 Datasources to scrape:
 ----------------------
 
-The list of sites requested by the challenge is [here](https://scitechmatcher.uniteideas.spigit.com/Page/challengebackground), however below are some more precise URLs, so you can go directly to scraping.
+The list of sites requested by the challenge is [here](https://scitechmatcher.uniteideas.spigit.com/Page/challengebackground), however below are some more precise URLs, so you can go directly to scraping.  
+
+**If you scrape a site, please share your dataset with the community =)  **
 
 
 Priority 1 records: Technology Offers & Requests
