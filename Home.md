@@ -30,7 +30,7 @@ The sources below would be very useful to show a working tool.
 This source has approx. 1,600 records.   
 
 Source name : Asian and Pacific Centre for Transfer of Technology (APCTT)  
-Source Homepage URL: http://www.apctt.org/ 
+Source Homepage URL: http://www.apctt.org/   
 Technology Offers URL : http://apctt.org/technology-offer  
 Technology Request URL : http://apctt.org/technology-request  
 
@@ -50,8 +50,8 @@ These are listings of organizations and companies.
 
 The source below contains approx. 700 records.  
 
-Source name : Global Cleantech Cluster Association (GCCA) 
-Source homepage URL: http://www.globalcleantech.org/
-URL for Companies : http://www.globalcleantech.org/en/custom/company/directory
+Source name : Global Cleantech Cluster Association (GCCA)  
+Source homepage URL: http://www.globalcleantech.org/  
+URL for Companies : http://www.globalcleantech.org/en/custom/company/directory  
 
 
